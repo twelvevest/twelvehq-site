@@ -92,15 +92,16 @@
   .parent svg{width:28px;height:28px}
   .parent small{font-family:Inter,sans-serif;font-size:.7rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6)}
   .stem{width:2px;height:32px;background:rgba(255,255,255,.25);margin:0 auto}
-  .branches{height:2px;background:rgba(255,255,255,.25);margin:0 16.66%}
-  .cos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
-  .co{border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:32px 26px;position:relative;display:flex;flex-direction:column;background:var(--navy-soft)}
+  .branches{height:2px;background:rgba(255,255,255,.25);margin:0 12.5%}
+  .cos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}
+  .co{border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:28px 22px;position:relative;display:flex;flex-direction:column;background:var(--navy-soft)}
   .co::before{content:"";position:absolute;top:-33px;left:50%;width:2px;height:32px;background:rgba(255,255,255,.25)}
   .co .role{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green-light);font-weight:600}
   .co h3{font-size:1.65rem;margin:10px 0 12px}
   .co p{color:rgba(255,255,255,.78);flex:1;font-size:.97rem}
   .co a{margin-top:22px;font-size:.9rem;font-weight:500;text-decoration:none;color:#fff;border-bottom:2px solid var(--green);align-self:flex-start;padding-bottom:2px}
-  @media(max-width:900px){.cos{grid-template-columns:1fr;margin-top:22px}.branches,.co::before{display:none}.stem{height:0}}
+  @media(max-width:1100px){.cos{grid-template-columns:1fr 1fr;margin-top:22px}.branches,.co::before{display:none}.stem{height:0}}
+  @media(max-width:620px){.cos{grid-template-columns:1fr}}
 
   /* Track record */
   .record{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -207,7 +208,7 @@
       </div>
       <div class="practice">
         <h3>Venture Building</h3>
-        <p>We build and operate companies that widen access to investing. Today these are Biya, TGI Club and Twelvevest.</p>
+        <p>We build and operate companies that widen access to capital and investing. Today these are Twelve Advisory, Biya, TGI Club and Twelvevest.</p>
         <div class="for">See our companies below</div>
       </div>
     </div>
@@ -218,7 +219,7 @@
   <div class="wrap">
     <div class="head">
       <h2>Our companies</h2>
-      <p>Twelve is the holding company for Biya, TGI Club and Twelvevest. Together, these companies take people from learning about money with gamified tools to co-investing with others within syndicates.</p>
+      <p>Twelve is the holding company for Twelve Advisory, Biya, TGI Club and Twelvevest. Twelve Advisory delivers our advisory work, while Biya, TGI Club and Twelvevest take people from learning about money with gamified tools to co-investing with others within syndicates.</p>
     </div>
 
     <div class="structure">
@@ -228,6 +229,12 @@
     </div>
 
     <div class="cos">
+      <div class="co">
+        <div class="role">Advisory</div>
+        <h3>Twelve Advisory</h3>
+        <p>Capital structuring and startup advisory for growth businesses, and technical advisory for private institutions, DFIs and government agencies on SME investor readiness, growth and economic development.</p>
+        <a href="#contact">Work with us</a>
+      </div>
       <div class="co">
         <div class="role">Education</div>
         <h3>Biya</h3>
